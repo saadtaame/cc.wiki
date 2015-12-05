@@ -6,7 +6,7 @@ For now, my language processor can scan/tokenize C files. I'm working on an LALR
 
 Here is the automaton produced for the following grammar for example.
 
-Grammar
+Grammar:
 <pre>
 Z: E $
 E: E + T
@@ -15,6 +15,6 @@ T: id
 T: ( E )
 </pre>
 
-Automaton
+Automaton:
 
 ![LR(0) automaton.](http://s22.postimg.org/oepf4hgf5/chart.png)
