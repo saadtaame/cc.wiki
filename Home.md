@@ -16,4 +16,5 @@ T: ( E )
 </pre>
 
 Automaton
+
 ![LR(0) automaton.](http://s22.postimg.org/oepf4hgf5/chart.png)
