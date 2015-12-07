@@ -1,6 +1,6 @@
-Welcome to the cc wiki!
+Welcome to the cc wiki !
 
-Visit regularly to check updates.
+Visit regularly for updates.
 
 For now, my language processor can scan/tokenize C files. I'm working on an LALR(1) parser generator as well. The parser generator can produce LR(0) automata for now.
 
